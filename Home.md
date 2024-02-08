@@ -9,3 +9,7 @@ https://github.com/openwrtdiy/openwrt-ipk/tree/main/luci-app-zerotier
 from
 
 https://github.com/vpei/luci-app-zerotier
+
+also
+
+https://github.com/animegasan/luci-app-zerotier
