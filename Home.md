@@ -25,7 +25,7 @@ https://github.com/animegasan/luci-app-zerotier
 
 herebis the history from immortalwrt
 
-https://github.com/Mattraks/lean-lede/commits/95f915abf12e15eecb290c64a619aaea917c1c36/package/lean/luci-app-zerotier
+https://github.com/coolsnowwolf/lede/commits/95f915abf12e15eecb290c64a619aaea917c1c36/package/lean/luci-app-zerotier
 
 https://github.com/1715173329/imoutowrt/commits/ac939ee905bd6201de79c726bc122724c054d2f3/package/lean/luci-app-zerotier
 
